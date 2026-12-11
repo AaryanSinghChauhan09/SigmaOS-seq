@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-seq"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "seq(1)-compatible checksum/sequence tool"
+upstream = []
+
+[contract]
+provides = ["seq"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "seq integration tests green"
+next_milestone = "Maintained"
