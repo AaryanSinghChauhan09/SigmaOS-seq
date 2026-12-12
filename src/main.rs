@@ -9,7 +9,10 @@ fn main() -> ExitCode {
         println!("Usage: seq [OPTION]... LAST\n  or:  seq [OPTION]... FIRST INC LAST\n\nPrint numbers from FIRST to LAST, in steps of INC.\n\n  -f, --format=FORMAT  use printf FORMAT for floating-point numbers\n  -s, --separator=SEP  use SEP instead of newline as separator\n  -w, --equal-width    equalize width by padding with leading zeroes\n      --help        display this help and exit\n      --version     output version information and exit");
         return ExitCode::SUCCESS;
     }
-    let mut o = SeqOpts { sep: "\n".into(), ..Default::default() };
+    let mut o = SeqOpts {
+        sep: "\n".into(),
+        ..Default::default()
+    };
     let mut nums: Vec<String> = Vec::new();
     let mut i = 0;
     while i < args.len() {

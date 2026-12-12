@@ -22,7 +22,11 @@ fn fmt_num(v: f64, opts: &SeqOpts, width: usize) -> String {
             let digits = if neg { &s[1..] } else { &s[..] };
             if digits.len() < width {
                 let pad = "0".repeat(width - digits.len());
-                return if neg { format!("-{pad}{digits}") } else { format!("{pad}{digits}") };
+                return if neg {
+                    format!("-{pad}{digits}")
+                } else {
+                    format!("{pad}{digits}")
+                };
             }
         }
         return s;
@@ -71,7 +75,10 @@ pub fn render(first: f64, inc: f64, last: f64, opts: &SeqOpts) -> String {
     }
     // width for -w: max formatted length
     let width = if opts.equal_width {
-        vals.iter().map(|v| fmt_num(*v, opts, 0).len()).max().unwrap_or(0)
+        vals.iter()
+            .map(|v| fmt_num(*v, opts, 0).len())
+            .max()
+            .unwrap_or(0)
     } else {
         0
     };
