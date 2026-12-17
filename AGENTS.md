@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - seq(1)-compatible checksum/sequence tool
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-seq-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
