@@ -1,6 +1,6 @@
 ---
 name: sigmaos-seq-maintenance
-description: Maintain SigmaOS-seq (system): seq(1)-compatible checksum/sequence tool
+description: "Maintain SigmaOS-seq (system): seq(1)-compatible checksum/sequence tool"
 ---
 
 # SigmaOS-seq Maintenance & Parity Skill
