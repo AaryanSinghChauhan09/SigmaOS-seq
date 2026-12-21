@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-seq
 - **Description:** seq(1)-compatible checksum/sequence tool
-- **Implementation:** Rust crate — 2 source file(s), ~1839 LOC
+- **Implementation:** Rust — 3 source file(s), ~2286 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
