@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS seq — print numbers in sequence"
+description = "seq(1)-compatible checksum/sequence tool"
 license = "GPL-3.0-or-later"
 publish = false
 
