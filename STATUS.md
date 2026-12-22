@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  seq
+- Provides:  `seq`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
