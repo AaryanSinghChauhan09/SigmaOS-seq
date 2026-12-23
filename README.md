@@ -1,6 +1,6 @@
 # SigmaOS-seq
 
-seq(1)-compatible sequence printer — faithful port of GNU coreutils `seq`.
+seq(1)-compatible sequence printer — SigmaOS-native `seq`.
 
 ## Features
 
