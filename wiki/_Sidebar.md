@@ -1,6 +1,7 @@
 ## SigmaOS-seq
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-seq — Development Plan
 - [seq_Wiki](seq_Wiki.md) — SigmaOS-seq Component Wiki
 
 ## Fleet
